@@ -1,0 +1,14 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+  },
+  {
+    "name": "public-apis",
+    "url": "https://github.com/public-apis/public-apis"
+  },
+  {
+    "name": "Visual Studio Code",
+    "url": "https://github.com/microsoft/vscode"
+  }
+]
