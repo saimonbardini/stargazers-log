@@ -7,7 +7,7 @@ async function loadRepositories() {
     if (!response.ok) throw new Error(`Request failed: ${response.status}`);
 
     const repositories = await response.json();
-    repositories.forEach((repository) => {
+    repositories.slice(0, -1).forEach((repository) => {
       const item = document.createElement("li");
       const link = document.createElement("a");
       link.href = repository.url;
