@@ -1,0 +1,23 @@
+[
+  {
+    "name": "freeCodeCamp",
+    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "description": "Open-source curriculum and projects for learning to code.",
+    "language": "TypeScript",
+    "starredAt": "2025-03-12"
+  },
+  {
+    "name": "public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "description": "A collective list of free APIs for use in software and web development.",
+    "language": "Python",
+    "starredAt": "2025-02-04"
+  },
+  {
+    "name": "Visual Studio Code",
+    "url": "https://github.com/microsoft/vscode",
+    "description": "A lightweight but powerful source code editor.",
+    "language": "TypeScript",
+    "starredAt": "2025-01-19"
+  }
+]
